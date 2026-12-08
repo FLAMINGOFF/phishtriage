@@ -165,7 +165,7 @@ services:
 
   # Catches every reply PhishTriage sends (dev/demo only). Web UI: http://localhost:8025
   mailpit:
-    image: axllent/mailpit:v1.34.0
+    image: axllent/mailpit:v1.34.1
     environment:
       MP_MAX_MESSAGES: "5000"
     ports:
